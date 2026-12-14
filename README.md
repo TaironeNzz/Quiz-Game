@@ -112,13 +112,14 @@ Os 4 arquivos abaixo **devem estar na mesma pasta**, pois o jogo usa caminhos re
 ```
 📂 Quiz-Game/
 ├──📂Jogo/
-    ├──📂Perguntas/
-    |  └──quiz1.JSON           # Banco de perguntas configurável
-    ├──📂Util
-    |   ├── Funcoes.py         # Funções auxiliares importadas pelo QuizGame.py         
-    |   └── halldafama.JSON    # Armazenamento persistente do Hall da Fama
-    └── QuizGame.py             # Arquivo principal (menus e lógica dos modos de jogo)
-
+|   ├──📂Perguntas/
+|   |  └── quiz1.JSON          # Banco de perguntas configurável
+|   ├──📂Util
+|   |   ├── Funcoes.py         # Funções auxiliares importadas pelo QuizGame.py         
+|   |   └── halldafama.JSON    # Armazenamento persistente do Hall da Fama
+|   └── QuizGame.py            # Arquivo principal (menus e lógica dos modos de jogo)
+├── README.md                  # Readme com os detalhes do jogo
+└── LICENSE                     
 ```
 
 ---
