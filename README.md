@@ -110,11 +110,15 @@ Os dados são salvos em `halldafama.JSON`, preservando o histórico entre execu�
 Os 4 arquivos abaixo **devem estar na mesma pasta**, pois o jogo usa caminhos relativos:
 
 ```
-📂 pasta-do-jogo/
-├── PB3.py             # Arquivo principal (menus e lógica dos modos de jogo)
-├── Funcoes.py         # Funções auxiliares importadas pelo PB3.py
-├── quiz1.JSON         # Banco de perguntas configurável
-└── halldafama.JSON    # Armazenamento persistente do Hall da Fama
+📂 Quiz-Game/
+├──📂Jogo/
+    ├──📂Perguntas/
+    |  └──quiz1.JSON           # Banco de perguntas configurável
+    ├──📂Util
+    |   ├── Funcoes.py         # Funções auxiliares importadas pelo QuizGame.py         
+    |   └── halldafama.JSON    # Armazenamento persistente do Hall da Fama
+    └── QuizGame.py             # Arquivo principal (menus e lógica dos modos de jogo)
+
 ```
 
 ---

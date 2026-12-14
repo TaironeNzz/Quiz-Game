@@ -8,8 +8,8 @@
 #do código, e estou ciente que estes trechos não serão considerados para fins de avaliação. 
 
 # BIBLIOTECAS:
-from Funcoes import dicas_aleatorias
-from Funcoes import dicas
+from Jogo.Util.Funcoes import dicas_aleatorias
+from Jogo.Util.Funcoes import dicas
 import random
 import os
 import json
@@ -32,17 +32,17 @@ def verificar_entrada():
 
 # FUNÇÃO PARA CARREGAR O ARQUIVO DO HALL DA FAMA:
 def carregar_hall():
-    with open('halldafama.JSON', 'r', encoding='utf-8') as hall:
+    with open('Util/halldafama.JSON', 'r', encoding='utf-8') as hall:
         return json.load(hall)
 
 # FUNÇÃO PARA CARREGAR O ARQUIVO DE PERGUNTAS:
 def carregar_perguntas():
-    with open('quiz1.JSON', 'r', encoding='utf-8') as arquivo:
+    with open('Perguntas/quiz1.JSON', 'r', encoding='utf-8') as arquivo:
         return json.load(arquivo)
     
 # FUNÇÃO PARA MODIFICAR O ARQUIVO DO HALL DA FAMA:
 def editar_hall(hall_fama_ordenado):
-    with open('halldafama.JSON', 'w', encoding='utf-8') as hall:
+    with open('Util/halldafama.JSON', 'w', encoding='utf-8') as hall:
         json.dump(hall_fama_ordenado,hall,indent=4)
     
 
