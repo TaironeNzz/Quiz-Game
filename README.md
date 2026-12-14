@@ -107,7 +107,7 @@ Os dados são salvos em `halldafama.JSON`, preservando o histórico entre execu�
 
 ## 📁 Estrutura de arquivos
 
-Os 4 arquivos abaixo **devem estar na mesma pasta**, pois o jogo usa caminhos relativos:
+Os arquivos abaixo **devem estar na mesma pasta**, pois o jogo usa caminhos relativos:
 
 ```
 📂 Quiz-Game/
