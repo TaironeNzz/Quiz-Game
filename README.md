@@ -126,8 +126,8 @@ Os arquivos abaixo **devem estar na mesma pasta**, pois o jogo usa caminhos rela
 
 ## 🚀 Como executar
 
-1. Baixe os 4 arquivos listados acima;
-2. Coloque todos na **mesma pasta**;
+1. Baixe o repositório;
+2. Coloque na pasta do arquivo QuizGame.py;
 3. Instale o **Python 3.13.0**;
 4. Utilize o sistema operacional **Windows**;
 5. Execute o arquivo principal:
