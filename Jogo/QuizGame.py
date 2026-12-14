@@ -8,8 +8,8 @@
 #do código, e estou ciente que estes trechos não serão considerados para fins de avaliação. 
 
 # BIBLIOTECAS:
-from Jogo.Util.Funcoes import dicas_aleatorias
-from Jogo.Util.Funcoes import dicas
+from Util.Funcoes import dicas_aleatorias
+from Util.Funcoes import dicas
 import random
 import os
 import json
