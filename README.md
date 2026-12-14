@@ -132,7 +132,7 @@ Os arquivos abaixo **devem estar na mesma pasta**, pois o jogo usa caminhos rela
 4. Utilize o sistema operacional **Windows**;
 5. Execute o arquivo principal:
    ```bash
-   python PB3.py
+   python QuizGame.py
    ```
 6. Insira seu nome (máximo de 15 caracteres);
 7. Escolha o modo desejado;
